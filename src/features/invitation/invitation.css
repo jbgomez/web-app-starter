@@ -1,0 +1,96 @@
+.postcard {
+  display: grid;
+  grid-template-columns: 46% minmax(0, 1fr);
+  width: min(100%, 63rem);
+  background: var(--card);
+  color: var(--card-foreground);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation);
+  overflow: clip;
+}
+.landscape {
+  position: relative;
+  min-block-size: 36rem;
+}
+.landscape svg {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.letter {
+  align-self: center;
+  padding: calc(14 * var(--space)) clamp(1.25rem, 4.8vw, 4rem)
+    calc(10 * var(--space));
+}
+.occasion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--space) * 3);
+  font-weight: var(--bold);
+  font-size: var(--size-label);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--primary);
+}
+.letter h1 {
+  font-size: var(--size-display);
+  text-wrap: balance;
+  margin-block: calc(var(--space) * 6);
+}
+.when {
+  font-size: var(--size-lead);
+  font-weight: var(--bold);
+}
+.message {
+  font-size: var(--size-lead);
+  text-wrap: pretty;
+  max-inline-size: 32ch;
+  margin: calc(var(--space) * 4) auto;
+  color: var(--muted-foreground);
+}
+.copy {
+  margin-block: calc(var(--space) * 8) calc(var(--space) * 2);
+}
+.copy .action {
+  min-inline-size: min(100%, 15rem);
+  min-block-size: calc(var(--target) + 2 * var(--space));
+}
+.manual {
+  display: grid;
+  gap: var(--space);
+  margin-top: calc(3 * var(--space));
+}
+.manual input {
+  min-width: 0;
+  width: 100%;
+  border: var(--hairline) solid var(--input);
+  border-radius: var(--radius);
+  padding: calc(2 * var(--space));
+}
+@media (width < 52rem) {
+  .postcard {
+    grid-template-columns: minmax(0, 1fr);
+    max-inline-size: 30rem;
+  }
+  .landscape {
+    min-block-size: 0;
+    aspect-ratio: 1.5;
+  }
+  .letter {
+    padding: calc(var(--space) * 6) calc(var(--space) * 5)
+      calc(var(--space) * 4);
+  }
+  .letter h1 {
+    margin-block: calc(var(--space) * 4);
+    font-size: clamp(2.25rem, 1.6rem + 5vw, 3rem);
+  }
+  .when,
+  .message {
+    font-size: var(--size-body);
+  }
+  .copy {
+    margin-block-start: calc(var(--space) * 5);
+  }
+}

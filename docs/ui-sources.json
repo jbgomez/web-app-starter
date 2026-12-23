@@ -1,0 +1,48 @@
+[
+  {
+    "repository": "https://github.com/jbgomez/design-engineering",
+    "revision": "67ebf3b47f98c82dbb9cdd00a8aff5aa85cd9c6b",
+    "version": "2.2.3",
+    "prefix": "skills/design-engineering/",
+    "target": ".agents/skills/design-engineering",
+    "files": {
+      "skills/design-engineering/SKILL.md": "2852bc9bddad9846abdafced8d0a4df98caa5200e78bcccec14982282c0b88a6",
+      "skills/design-engineering/assets/CRITIQUE-REPORT.md.template": "03dddcb11ece297090ebcc55a98aff26aa60d9d3c39ae73b99ba5efc92dd848e",
+      "skills/design-engineering/assets/DESIGN.md.template": "fa9b47711e92208a3c755002c26af8a041fc01c9662a9e49cc6467cf3cbc6460",
+      "skills/design-engineering/assets/PRODUCT.md.template": "44b68ff24a1b9c3eece0d36149ca85264509754750d9f3e9a6f8a896cbdc66e5",
+      "skills/design-engineering/references/accessibility-and-ergonomics.md": "c8f1f37b0b68c6fb7c0ac709a0ebf4529b5abc42ec7847bd40fa3aeb764aa895",
+      "skills/design-engineering/references/discovery-and-modes.md": "d6c6137b7eaf4f404efec114e86dcb77a5cd49822ace73b96921129e77ad2c89",
+      "skills/design-engineering/references/experience-and-direction.md": "fe1c0a6902cc1924520c5c09ec4b6f762620b3de7588855d1db46a7cb7fce6c3",
+      "skills/design-engineering/references/interaction-and-motion.md": "6a37c6060c84f54af993e39b0408d4117354506734f53fcccf67dd8f6fd6ebb5",
+      "skills/design-engineering/references/learning-protocol.md": "12ce879c6fc29f71d01ba6ee6b7698a23bf82ac4f441ee11b7eeac671d0c4ded",
+      "skills/design-engineering/references/legacy-modernization.md": "5664ab889c17684c08d213a4266e6be1e4346fb8f55f58c6f510a898c6aa3248",
+      "skills/design-engineering/references/platform-idioms.md": "028fbf19f2eea53eecfad5c7aec61a1afc82b2b1eae69062a4d174423a6899ae",
+      "skills/design-engineering/references/react-motion.md": "61b5740e10db572529fac9d45e8afb1369d4e703d712f8a3a1859297e8dfd417",
+      "skills/design-engineering/references/reference-research.md": "ca57f1cc623cb33b528e9e09728cef9a9eea42e054a103e7d07905abdef37a12",
+      "skills/design-engineering/references/review-and-verification.md": "c1ddb27f158a739cf661f8b88bc574307b9127d0677fbe4eb9623252614d3735",
+      "skills/design-engineering/references/visual-and-interaction-craft.md": "89d01a9ea3048d78ede32d03f6f4cede8c41cd7061993c2f925748b52a89a401",
+      "skills/design-engineering/references/web-motion.md": "7f71939fb66e3d277f5d8d58f66a5ac7fd5be2d7bf8aa679cdff481afb7cdae2",
+      "skills/design-engineering/scripts/inspect-ui.mjs": "be1f54682e486f101648ed8d779c6d9ccb729d0c4fe2b05b28a2299d1900d876",
+      "LICENSE": "989d7cab4e47ac32427630f930709cd8d5221c6ab9b81a25b1118a72305c8294",
+      "NOTICE.md": "3e11f848d6c7b412744b1300c9518722b85fbefb3642005dd325a702bb145a61"
+    }
+  },
+  {
+    "repository": "https://github.com/GoogleChrome/modern-web-guidance",
+    "revision": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+    "version": "1.0.5",
+    "prefix": "skills/modern-web-guidance/guides/",
+    "target": "docs/web-platform",
+    "files": {
+      "skills/modern-web-guidance/guides/accessibility/accessibility.md": "752d3998044bbcdd2736262906ba0951fd6e334efeb52ebf1f8f54cbb6e21217",
+      "skills/modern-web-guidance/guides/accessibility/accessible-error-announcement.md": "82b0bc7b4a67cc1aa7d9ddfbbc5c1289560e851bad7597f3fff6db5964ace3c7",
+      "skills/modern-web-guidance/guides/accessibility/respect-os-text-scale.md": "c6bc60d7b68cb2723dee1ac1cc6b5801bf2fec1b1957c7751a36e05030e38904",
+      "skills/modern-web-guidance/guides/css/responsive-design.md": "4bd7f40d677cbaeaebddac90aa2b23a81701ef6c2215b689148906f8d4d2da8f",
+      "skills/modern-web-guidance/guides/forms/forms.md": "520189142652662313fd4107ee20232cddc89f33a9e99dedb8d789275367f9c3",
+      "skills/modern-web-guidance/guides/ui-behaviors/motion.md": "332a13a46a95bcea8f20385f95c19c0eda49aeeb613c29acdde4f11a9ce76824",
+      "skills/modern-web-guidance/guides/ui-components/dialog.md": "6b6557396adca4793763452e43828975896956d7a47a1cb5b92dba2e27782a88",
+      "skills/modern-web-guidance/guides/visual-design/dark-mode.md": "c57fdef7a64529c61a2579969fc8d8a2053f80ae874b09174b00167b3a25d124",
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  }
+]

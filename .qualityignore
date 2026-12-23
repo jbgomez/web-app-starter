@@ -1,0 +1,15 @@
+.agents/
+docs/ui-sources.json
+docs/web-platform/
+node_modules/
+.cloudflare/
+.wrangler/
+dist/
+coverage/
+test-results/
+playwright-report/
+blob-report/
+.env*
+.dev.vars*
+.vscode/
+.idea/

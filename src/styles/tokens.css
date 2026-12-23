@@ -1,0 +1,103 @@
+/* Foundations. Change this palette for the whole product. */
+:root {
+  --ink: #18354a;
+  --porcelain: #fffdf6;
+  --cold: #e3ebf0;
+  --midnight: #101e2b;
+  --slate: #1c3040;
+  --mist: #f2f4f2;
+  --berry: #aa3726;
+  --coral: #ffab90;
+  --body: "DM Sans Variable",system-ui,sans-serif;
+  --display: "Fraunces Variable",Georgia,serif;
+  --size-label: 0.8125rem;
+  --size-small: 0.9375rem;
+  --size-body: 1rem;
+  --size-lead: 1.125rem;
+  --size-heading: 2rem;
+  --size-display: clamp(2.6rem,1.65rem + 3vw,4.5rem);
+  --leading-tight: 1.02;
+  --leading-label: 1.25;
+  --leading-body: 1.55;
+  --regular: 400;
+  --medium: 500;
+  --bold: 650;
+  --tracking-tight: -.045em;
+  --tracking-wide: .15em;
+  --space: .25rem;
+  --radius: .75rem;
+  --radius-lg: 1.35rem;
+  --pill: 999px;
+  --hairline: 1px;
+  --outline: 3px;
+  --elevation: 0 1.25rem 4rem var(--shadow);
+  --layer-raised: 1;
+  --target: 2.75rem;
+  --quick: 120ms;
+  --ease-out: cubic-bezier(.16,1,.3,1);
+  color-scheme: light dark;
+}
+[data-appearance="light"] {
+  color-scheme: light;
+}
+[data-appearance="dark"] {
+  color-scheme: dark;
+}
+
+/* Role pairs are light, dark. Re-resolve aliases inside gallery examples. */
+:root,
+[data-appearance] {
+  --background: light-dark(var(--cold),var(--midnight));
+  --foreground: light-dark(var(--ink),var(--mist));
+  --card: light-dark(var(--porcelain),var(--slate));
+  --card-foreground: var(--foreground);
+  --muted: light-dark(#d0dfe7,#344c5c);
+  --muted-foreground: light-dark(#445c6c,#c1d1dc);
+  --border: light-dark(#607581,#91a9b9);
+  --input: var(--border);
+  --ring: light-dark(#1257a3,#a2d6ff);
+  --primary: light-dark(var(--berry),var(--coral));
+  --primary-foreground: light-dark(var(--porcelain),var(--midnight));
+  --primary-hover: light-dark(#902b1c,#ffc0ac);
+  --primary-active: light-dark(#792012,#ff997a);
+  --success: light-dark(#d6eee1,#154537);
+  --success-foreground: light-dark(#134934,#d5ffe3);
+  --destructive: light-dark(#ffe4df,#642423);
+  --destructive-foreground: light-dark(#771e15,#ffece9);
+  --shadow: light-dark(#25456124,#00000042);
+  /* Invitation artwork */
+  --sky: light-dark(#2f5b86,#142b4c);
+  --horizon: light-dark(#eeb298,#8a7189);
+  --summit: light-dark(#fae3d0,#d0d5ec);
+  --ridge: light-dark(#7393ad,#527694);
+  --hill: light-dark(#3a6a86,#315a73);
+  --pine: light-dark(#11425a,#12374a);
+  --spruce: light-dark(#0a3042,#0a2435);
+  --snow: light-dark(#fff6e7,#d9e4ef);
+  --frost: light-dark(#becfd7,#88a6bc);
+  --cabin: #cc4225;
+  --wood: #862d1c;
+  --glow: #ffce70;
+  --moon: #ffe5a3;
+}
+@theme inline {
+  --font-sans: var(--body);
+  --font-serif: var(--display);
+  --font-weight-semibold: var(--bold);
+  --spacing: var(--space);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+}
