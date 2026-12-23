@@ -22,6 +22,8 @@ Ask your agent to publish when ready. Agree on the audience and choose the [web 
 - **Start from GitHub** — On the original starter select **Use this template** → **Create a new repository**, choose your account and Private. Clone your copy. Change the Worker name in [cloudflare.config.ts](cloudflare.config.ts) before connecting. Each app has independent history. Future template changes arrive only when you choose to bring them over.
 - **Browser setup** — For a fresh, unedited project, see [Cloudflare's browser workflow](https://developers.cloudflare.com/workers/platform/deploy-buttons/). It creates a repository and can publish immediately. Review visibility, build commands, branch, access and costs first.
 
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/jbgomez/web-app-starter)
+
 ## Run it yourself
 
 Use Git, [Node](https://nodejs.org/en/download) 24.24.0 and [Bun](https://bun.com/docs/installation) 1.5.0. From a clean copy, review the scripts and lockfile, then run the following.

@@ -12,3 +12,5 @@ The release environment is Linux x64 with Node 24.24.0, Bun 1.5.0, cf 1.3.0, Clo
 ## Still requires separate verification
 
 A dry run does not upload. Verify hosted build settings, access isolation, billing, real Google consent, actual mail, live schedules, DNS, HTTPS and rollback only with authorized targets. Run real assistive technology and device tests. Chromium emulation and automated checks cannot establish full accessibility or compatibility with other operating systems.
+
+The v1 rehearsal rejected each deliberate fault listed above as well as a literal feature color. The restored export passed 18 Vitest checks and 16 browser cases. Both `cf deploy --prebuilt --dry-run` and `cf workers versions create --prebuilt --dry-run` accepted the built output. If a first install reports a missing workerd binary, inspect download errors, disk quotas and optional platform packages before changing trust. The clean run here required a cache on a filesystem with enough space.
